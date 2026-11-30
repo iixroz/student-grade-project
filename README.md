@@ -1,9 +1,9 @@
 # Student Grading System
 
-A simple Python practice project that allows users to enter a student's grades in two subjects and automatically calculates the average score.
+A simple Python practice project that allows users to enter a student's grades in three subjects and automatically calculates the average score.
 
 ### Features
-- Enter grades for two subjects.
+- Enter grades for three subjects.
 - Calculate the average automatically.
 - Display the final average.
 
