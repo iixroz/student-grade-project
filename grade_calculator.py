@@ -16,3 +16,4 @@ if average >= 60:
     print("Result: Passed!")
 else:
     print("Result: Failed!")
+    #hi Im laith
